@@ -23,7 +23,8 @@
 
 			<div class="form-group mb-4">
 				<label>Description</label>
-				<SfRichTextEditor ID="Description" @bind-Value="Product.description">
+				<SfRichTextEditor ID="Description"
+                      @bind-Value="Product.description">
 				</SfRichTextEditor>
 				<ValidationMessage For="() => Product.description" />
 			</div>
